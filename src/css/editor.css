@@ -1,0 +1,9 @@
+*{box-sizing:border-box}
+:root{--wine:#783c32;--serif:Georgia,serif}
+body{margin:0;color:#322b24;font-family:system-ui,sans-serif}
+.container{max-width:1120px;width:calc(100% - 40px);margin:auto}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+h1,h2,h3{font-family:var(--serif);line-height:1.1}
+.section-kicker{font-size:11px;font-weight:750;letter-spacing:.12em;color:#8b5143}
+[hidden]{display:none!important}
